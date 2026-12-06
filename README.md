@@ -4,9 +4,13 @@ A hand-built, Grafana-style telemetry engine in plain Java.
 
 Start with [`REQUIREMENTS.md`](REQUIREMENTS.md). Log every design choice in [`docs/decisions.md`](docs/decisions.md).
 
+## Open in IntelliJ
+
+File > Open, select `pom.xml`, choose "Open as Project". IntelliJ imports the Maven build and uses its bundled Maven. Set the Project SDK to JDK 17 or newer. IDE files (`.idea/`, `*.iml`) are git-ignored, so nothing machine-specific gets committed.
+
 ## Run
 
-Requires JDK 17+ and Maven.
+Requires JDK 17+ and Maven (IntelliJ bundles Maven, so a separate install is optional).
 
 ```bash
 mvn test                 # run the tests
